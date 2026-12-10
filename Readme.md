@@ -10,27 +10,27 @@ and a malware test is recommended before for your own satisfaction.
 
 ### LIST (10/12/26)
 -------------------------
-1. World of Goo. (Arcade,Puzzle)
+1. **World of Goo**. (Arcade,Puzzle)
    Comes with screen Adjustment menu. so re adjust the screen once before playing. tap with four fingers to activate.
    ![wog](preview/wog1.jpg)
    ![wog](preview/wog2.jpg)
 --------------------------
-2. BattleHeart. (2D RPG)
+2. **BattleHeart**. (2D RPG)
    just Install and play
    ![bh](preview/bh1.jpg)
    ![bh](preview/bh2.jpg)
 --------------------------
-3. Zombieville USA 1. (Arcade)
+3. **Zombieville USA 1**. (Arcade)
   just install and play.
   ![zv](preview/zv1.jpg)
   ![zb](preview/zv2.jpg)
 --------------------------
-4. 101 Games in 1 (Arcade)
+4. **101 Games in 1** (Arcade)
   just install and play. have screen Adjustment menu.
   ![101](preview/101.jpg)
   ![101](preview/102.jpg)
 --------------------------  
-5. Slayin (Arcade)
+5. **Slayin** (Arcade)
   just install and play 
   ![slay](preview/slay1.jpg)
   ![slay](preview/slay2.jpg)
