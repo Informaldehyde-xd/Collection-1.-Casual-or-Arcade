@@ -8,7 +8,7 @@ These are the Compilation Of the games Made for the Requests. Generally Small ga
 only install if you trust the source.
 and a malware test is recommended before for your own satisfaction.
 
-### LIST (10/12/26)
+### LIST (20/12/26)
 -------------------------
 1. World of Goo. (Arcade,Puzzle)
    Comes with screen Adjustment menu. so re adjust the screen once before playing. tap with four fingers to activate.
@@ -35,3 +35,10 @@ and a malware test is recommended before for your own satisfaction.
   ![slay](preview/slay1.jpg)
   ![slay](preview/slay2.jpg)
 --------------------------
+6. Punch Hero (Arcade)
+  it just install and play.
+  ![ph](preview/ph1.jpg)
+  ![ph](preview/ph2.jpg)
+  ![ph](preview/ph3.jpg)
+  ![ph](preview/ph4.jpg)
+-----------------
