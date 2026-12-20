@@ -48,7 +48,7 @@ and a malware test is recommended before for your own satisfaction.
 ------------------------
 8. FPS man (Horror)
  it's just install and play indie game.
- ![fps](preview/fpsjpg)
+ ![fps](preview/fps.jpg)
 -----------------------
 9. Turbo Boat (Java, Casual)
  it's just install and play.
