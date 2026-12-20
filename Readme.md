@@ -42,3 +42,15 @@ and a malware test is recommended before for your own satisfaction.
   ![ph](preview/ph3.jpg)
   ![ph](preview/ph4.jpg)
 -----------------
+7. RGB Colour Match Runner (Arcade)
+  it's just install and play, with many Ads SDKs blocked.
+  ![RGB](preview/rgb.jpg)
+------------------------
+8. FPS man (Horror)
+ it's just install and play indie game.
+ ![fps](preview/fpsjpg)
+-----------------------
+9. Turbo Boat (Java, Casual)
+ it's just install and play.
+ ![tb](preview/tb.jpg)
+ ----------------------
